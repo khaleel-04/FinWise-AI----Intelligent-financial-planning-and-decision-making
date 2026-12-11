@@ -1,6 +1,6 @@
-# FinWise AI — Intelligent Financial Planning & Decision Support live : https://finwise-ai----intelligent-financial-planning-and-decision-maki.streamlit.app/
-
+# FinWise AI — Intelligent Financial Planning & Decision Support
 **Making personal finance smarter through data-driven intelligence.**
+ live : https://finwise-ai----intelligent-financial-planning-and-decision-maki.streamlit.app/
 
 FinWise AI is an AI-powered personal finance platform designed to help individuals understand spending habits, manage budgets, forecast expenses, and make informed financial decisions. By combining data analytics, machine learning, and interactive visualizations, FinWise AI transforms financial records into meaningful insights for better financial planning.
 
